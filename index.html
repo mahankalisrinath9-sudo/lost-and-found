@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Lost & Found</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>College Lost & Found Portal</h1>
+
+<div class="container">
+
+<select id="type">
+<option value="Lost">Lost Item</option>
+<option value="Found">Found Item</option>
+</select>
+
+<input type="text" id="item" placeholder="Item Name">
+
+<input type="text" id="place" placeholder="Location">
+
+<input type="text" id="contact" placeholder="Contact Number">
+
+<input type="file" id="image">
+
+<button onclick="addItem()">Submit</button>
+
+</div>
+
+<div class="searchBox">
+<input type="text" id="search" placeholder="Search item..." onkeyup="searchItem()">
+</div>
+
+<h2>Reported Items</h2>
+
+<div id="list"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
